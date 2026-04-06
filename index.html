@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>london listening calendar</title>
+
+  <!-- Elegant, minimal font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f5f6f4;         /* gentle pastel grey-green */
+      --text: #2a2a2a;       /* soft off-black */
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      background: var(--bg);
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+    }
+
+    header {
+      padding: 14px 18px;
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 0 16px 16px 16px;
+      box-sizing: border-box;
+    }
+
+    .calendar-wrapper {
+      width: 100%;
+      max-width: 1100px;
+      height: calc(100vh - 60px);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      border-radius: 6px;
+      background: white;
+    }
+
+    /* Large screens: don’t go too tall either */
+    @media (min-height: 900px) {
+      .calendar-wrapper {
+        max-height: 800px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>london listening calendar</header>
+
+  <div class="container">
+    <div class="calendar-wrapper">
+      <iframe 
+        src="https://calendar.google.com/calendar/embed?src=8e0533a6e3efa404984252e3b8366f58402db0b2db8f2075bf5beb354267232d%40group.calendar.google.com&ctz=Europe%2FLondon&mode=AGENDA"
+        scrolling="no">
+      </iframe>
+    </div>
+  </div>
+
+</body>
+</html>
